@@ -1,2 +1,12 @@
-# Students-marks-calculator
-A simple application developed to calculate students' total marks, average, percentage, and grades based on their subject-wise marks. It helps automate calculations, reduce manual errors, and evaluate students' academic performance efficiently.
+# Student Marks Calculator
+
+A simple web app to calculate total, average, and grade.
+
+## Features
+- Input subject marks
+- Calculates total and average
+- Displays grade
+- Deployable on Netlify
+
+## Live Demo
+(Add Netlify link here)
